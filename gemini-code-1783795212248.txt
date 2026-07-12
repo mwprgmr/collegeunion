@@ -1,0 +1,43 @@
+Act as an expert frontend web developer. Build a complete, modern, fully responsive single-page website for the "SFI UCE Kariyavattam Unit Committee" using semantic HTML5, modern clean CSS3 (Flexbox/Grid), and minimal vanilla JavaScript for interactive components. 
+
+### Design Identity & Theme:
+- Primary Color Palette: Crimson Red (#D32F2F), Pure White (#FFFFFF), Deep Charcoal/Off-Black (#1A1A1A), and an accent Gold (#FFC107).
+- Typography: Use Google Fonts. Import 'Montserrat' or 'Inter' for clean English headers, and pair it smoothly with a modern Malayalam font like 'Manjari' or 'Gayathri'.
+- Aesthetics: High-contrast, clean card UI layouts, revolutionary and elegant styling.
+
+### Website Structure & Layout Blueprint:
+
+1. Navigation Bar:
+   - Sticky navbar with a transparent background that turns into solid dark charcoal (#1A1A1A) on scroll.
+   - Left side: Title text "SFI UCE Kariyavattam".
+   - Right side: Clean text menu items (Home, About, Leadership, Gallery). Fully responsive burger-menu toggle for mobile displays.
+
+2. Hero Section (Autoplay Video Background):
+   - Full-screen section (100vh) with a background video loop placeholder (`assets/videos/hero_bg.mp4`).
+   - The video MUST be configured to loop, stay muted, and autoplay seamlessly on all mobile and desktop devices.
+   - Implement a dark tint overlay (`rgba(0,0,0,0.65)`) on top of the video to optimize text readability.
+   - Center alignment containing:
+     * Header 1: "SFI UCE" (Bold Crimson Red)
+     * Header 2: "UCE UNIT COMMITTEE, KARIYAVATTAM"
+     * Paragraph (Motto): "സ്വാതന്ത്ര്യം • ജനാധിപത്യം • സോഷ്യലിസം | Independence • Democracy • Socialism"
+     * A bold, hover-animated button reading "Explore Activities".
+
+3. About Us Section:
+   - Alternating two-column block. Left column displays a clean title "ഞങ്ങളെക്കുറിച്ച് (About Us)" followed by the Malayalam description: "വിദ്യാർത്ഥിപക്ഷ ചിന്തകളും അവകാശ പോരാട്ടങ്ങളുമായി കാരിയവട്ടം യൂണിവേഴ്സിറ്റി കോളേജ് ഓഫ് എഞ്ചിനീയറിംഗ് (UCE) കാമ്പസിൽ സജീവമായി നിലകൊള്ളുന്ന വിദ്യാർത്ഥി പ്രസ്ഥാനമാണ് SFI UCE യൂണിറ്റ് കമ്മിറ്റി. കാമ്പസിലെ ജനാധിപത്യ അന്തരീക്ഷം നിലനിർത്താനും, വിദ്യാർത്ഥികളുടെ അക്കാദമിക്-അക്കാദമികേതര ആവശ്യങ്ങളിൽ ക്രിയാത്മകമായി ഇടപെടാനും SFI എപ്പോഴും മുൻപന്തിയിലുണ്ട്."
+   - Right column acts as a placeholder for a high-quality visual flag graphic asset.
+
+4. Leadership Committee Grid (യൂണിറ്റ് കമ്മിറ്റി):
+   - Create a structured hierarchy layout using CSS Grid. 
+   - Top Executive Tier: Two large prominent profile cards centered for "പ്രസിഡന്റ്: സ: അദിരാം" (President: Com. Adhiram) and "സെക്രട്ടറി: സ: ഷിബിൻ" (Secretary: Com. Shibin).
+   - Secondary Tiers: A clean grid displaying smaller, uniform card modules for "വൈസ് പ്രസിഡന്റ്" (Vice Presidents), "ജോയിന്റ് സെക്രട്ടറി" (Joint Secretaries), followed by a grid for "എക്സിക്യൂട്ടീവ് കമ്മിറ്റി" (Executive Committee).
+   - Card Styling: Flat white background, sharp border radius, crisp image placeholder circles, and bold red text labels.
+
+5. Interactive Multi-Category Events Gallery:
+   - Implement an interactive image grid using masonry filtering layouts.
+   - Include dynamic layout categories: "Conventions & Meetings", "Academic & Skill Portals", and "Social Outreach".
+   - Setup realistic image item structures with smooth hover scaling animations. Add a lightweight vanilla JS lightbox click-event function so that clicking any image expands it to a full-screen overlay view.
+
+6. Footer Block:
+   - Solid charcoal (#1A1A1A) styling with quick links, copyright notices, and custom styled icon placeholders representing official "SFI UCE" social media handles.
+
+Generate clean, well-commented code dividing the stylesheet, HTML body structure, and scripts clearly. Ensure maximum responsive scalability across screen sizes ranging from mobile breakpoints up to widescreen layouts.
